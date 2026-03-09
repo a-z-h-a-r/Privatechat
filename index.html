@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Private Chat — Local</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.5.4/socket.io.min.js"></script>
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <div class="brand">Private Chat</div>
+        <div id="user-list" class="user-list"></div>
+      </aside>
+
+      <main class="main">
+        <header class="chat-header">
+          <div id="current-chat" class="current-chat">Not connected</div>
+          <div id="me" class="me"></div>
+        </header>
+
+        <div id="messages" class="messages"></div>
+
+        <form id="msg-form" class="msg-form">
+          <input id="msg-input" autocomplete="off" placeholder="Type a message..." />
+          <button type="submit">Send</button>
+        </form>
+      </main>
+
+      <div id="overlay" class="overlay">
+        <div class="login-card">
+          <h2>Enter your name</h2>
+          <input id="name-input" placeholder="Your display name" />
+          <button id="join-btn">Join</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="/static/chat.js"></script>
+  </body>
+  </html>
